@@ -142,8 +142,6 @@ Prachi Pandey
 
 B.Tech in Artificial Intelligence and Machine Learning
 
-COER University
-
 ## Project Status
 
 Actively developed as an AI and Machine Learning portfolio project.
