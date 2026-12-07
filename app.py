@@ -13,13 +13,13 @@ if "healing_log" not in st.session_state:
     st.session_state.healing_log = None
 import pandas as pd
 import numpy as np
-from src.quality_scanner import scan_data_quality
-from src.anomaly_detector import detect_anomalies
-from src.self_healing_engine import self_heal_data
-from src.quality_score import calculate_quality_score
+from quality_scanner import scan_data_quality
+from anomaly_detector import detect_anomalies
+from self_healing_engine import self_heal_data
+from quality_score import calculate_quality_score
 import plotly.express as px
-from src.root_cause_analyzer import analyze_root_causes
-from src.report_generator import generate_report
+from root_cause_analyzer import analyze_root_causes
+from report_generator import generate_report
 
 # PAGE CONFIGURATION 
 
