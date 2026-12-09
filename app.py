@@ -433,7 +433,7 @@ if st.button("🚀 Start Self-Healing"):
     st.download_button(
         label="📥 Download Cleaned Dataset",
         data=csv_data,
-        file_name="datapulse_cleaned_data.csv",
+        file_name="dataheal_cleaned_data.csv",
         mime="text/csv"
     )
 if st.button("Heal Dataset"):
@@ -623,6 +623,6 @@ if "report_text" in st.session_state:
     st.download_button(
         label="⬇️ Download Report",
         data=st.session_state["report_text"],
-        file_name="DataPulse_AI_Report.txt",
+        file_name="DataPHeal_AI_Report.txt",
         mime="text/plain"
     )
