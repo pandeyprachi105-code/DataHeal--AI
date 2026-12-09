@@ -83,7 +83,7 @@ st.markdown("""
 # HEADER 
 
 st.markdown(
-    '<div class="main-title">🔍 DataPulse AI</div>',
+    '<div class="main-title">🔍 DataHeal AI</div>',
     unsafe_allow_html=True
 )
 
@@ -98,7 +98,7 @@ st.divider()
 
 # SIDEBAR 
 
-st.sidebar.title("⚙️ DataPulse AI")
+st.sidebar.title("⚙️ DataHeal AI")
 
 st.sidebar.markdown("""
 ### Navigation
