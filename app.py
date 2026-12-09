@@ -301,7 +301,7 @@ else:
     )
 
     st.markdown("""
-    ### 🔍 What DataPulse AI will detect
+    ### 🔍 What DataHeal AI will detect
 
     - Missing values
     - Duplicate records
