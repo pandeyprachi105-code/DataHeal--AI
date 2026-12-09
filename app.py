@@ -24,7 +24,7 @@ from report_generator import generate_report
 # PAGE CONFIGURATION 
 
 st.set_page_config(
-    page_title="DataPulse AI | Data Detective",
+    page_title="DataHeal AI | Data Detective",
     page_icon="🔍",
     layout="wide"
 )
