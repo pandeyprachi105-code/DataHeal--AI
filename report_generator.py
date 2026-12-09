@@ -13,7 +13,7 @@ def generate_report(
     report = []
 
     # Report Header
-    report.append("DATAPULSE AI")
+    report.append("DATAHEAL AI")
     report.append("SELF-HEALING DATA DETECTIVE")
     report.append("=" * 50)
 
