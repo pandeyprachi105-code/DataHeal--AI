@@ -1,8 +1,8 @@
-# DataPulse AI - Self-Healing Data Detective
+# DataHeal AI - Self-Healing Data Detective
 
 ## Project Overview
 
-DataPulse AI is an intelligent data quality analysis and self-healing application developed using Python and Streamlit. It helps users identify data quality issues, detect anomalies, analyze possible root causes, automatically repair common data problems, and generate quality reports.
+DataHeal AI is an intelligent data quality analysis and self-healing application developed using Python and Streamlit. It helps users identify data quality issues, detect anomalies, analyze possible root causes, automatically repair common data problems, and generate quality reports.
 
 The project aims to simplify data cleaning through an interactive dashboard.
 
@@ -53,7 +53,7 @@ The project aims to simplify data cleaning through an interactive dashboard.
 ## Project Structure
 
 ```text
-DataPulse-AI/
+DataHeal-AI/
 |
 |-- app.py
 |-- requirements.txt
@@ -74,13 +74,13 @@ DataPulse-AI/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/DataPulse-AI.git
+git clone https://github.com/YOUR_USERNAME/DataHeal-AI.git
 ```
 
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd DataPulse-AI
+cd DataHeal-AI
 ```
 
 ### Step 3: Create a Virtual Environment
@@ -124,7 +124,7 @@ The application will open in your web browser.
 
 ## Project Objective
 
-The objective of DataPulse AI is to reduce the manual effort involved in data preprocessing by providing automated data quality analysis and repair capabilities through a user-friendly interface.
+The objective of DataHeal AI is to reduce the manual effort involved in data preprocessing by providing automated data quality analysis and repair capabilities through a user-friendly interface.
 
 ## Future Enhancements
 
